@@ -24,7 +24,9 @@ Design (causal, no fitted schedule; the final window is unseen future bars):
   trade guardrail even in a flat window.
 
 Deterministic: decisions come only from bar closes and account state.
-No clock, no randomness, no network.
+No clock, no randomness, no network. Revision: constants below are
+named once here so the rotation, exposure gate and hysteresis band
+stay consistent across every rebalance.
 """
 
 import math
